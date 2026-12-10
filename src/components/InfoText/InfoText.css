@@ -1,0 +1,33 @@
+/* Texto explicativo: área de leitura, com medida confortável */
+.info-text-box {
+  width: 100%;
+  padding: 32px clamp(20px, 4vw, 44px) 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border: 1px solid var(--color-line);
+  border-left: 8px solid var(--color-cian);
+  border-radius: var(--radius);
+}
+
+.info-text-box h1 {
+  width: 100%;
+  font-size: var(--text-2xl);
+}
+
+.info-text-box hr {
+  width: 72px;
+  border: 0;
+  border-top: 4px solid var(--color-ipe);
+}
+
+.info-text-box p {
+  max-width: 72ch;
+  font-size: var(--text-lg);
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: left;
+}

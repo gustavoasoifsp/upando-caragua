@@ -1,0 +1,6 @@
+/* O visual do cartão e do formulário de cadastro está em index.css
+   (seção "Autenticação"). Aqui entram apenas ajustes específicos desta página. */
+
+.register-box {
+  max-width: 480px;
+}

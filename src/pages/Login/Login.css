@@ -1,0 +1,8 @@
+/* O visual do cartão e do formulário de login está em index.css
+   (seção "Autenticação"), compartilhado com Cadastro, Recuperar e Redefinir. */
+
+#alert-title {
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}

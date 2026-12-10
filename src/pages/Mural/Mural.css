@@ -1,0 +1,195 @@
+.mural-area {
+  width: min(960px, 100% - 2 * var(--gutter));
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 28px;
+}
+
+.mural-search-box {
+  --focus-ring: var(--color-ipe);
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  background: var(--color-zure);
+  color: var(--color-white);
+  border-bottom: 6px solid var(--color-ipe);
+  border-radius: var(--radius);
+}
+
+.mural-search-box h1 {
+  font-size: var(--text-xl);
+  letter-spacing: 0.08em;
+}
+
+/* Garantir contraste adequado em modo normal */
+.mural-search-box {
+  background: var(--color-zure);
+  color: var(--color-white);
+}
+
+.mural-search-box h1 {
+  color: var(--color-white);
+}
+
+/* Modo high contrast: cores para melhor legibilidade */
+[data-mode="high-contrast"] .mural-search-box {
+  background: var(--color-contrast-slate);
+  border-bottom: 6px solid var(--color-contrast-ipe);
+  color: var(--color-contrast-text);
+}
+
+[data-mode="high-contrast"] .mural-search-box h1 {
+  color: var(--color-contrast-text);
+}
+
+[data-mode="high-contrast"] .search-bar {
+  background: #0d0d0d;
+  color: var(--color-contrast-text);
+  border-color: var(--color-contrast-ipe);
+}
+
+[data-mode="high-contrast"] .search-button {
+  background: var(--color-contrast-ipe);
+  color: var(--color-contrast-slate);
+  border-color: var(--color-contrast-ipe);
+}
+
+/* Contraste reforçado para campos de entrada no modo normal */
+.mural-search-box .search-bar {
+  background: #fffdf8;
+  color: var(--color-ink);
+  border: 2px solid var(--color-white);
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+
+.mural-search-box .search-bar::placeholder {
+  color: #66767f;
+}
+
+.mural-search-box .search-bar:focus {
+  outline-offset: -2px;
+  border-color: var(--color-ipe);
+}
+
+.mural-search-box .search-button {
+  background: var(--color-ipe);
+  color: var(--color-slate);
+  border: 2px solid var(--color-ipe);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.mural-search-area {
+  flex: 1 1 260px;
+  max-width: 380px;
+  display: flex;
+  align-items: stretch;
+}
+
+/* ---------- Select personalizável (appearance: base-select) ---------- */
+
+select,
+::picker(select) {
+  appearance: base-select;
+}
+
+select::picker-icon {
+  transition: rotate 0.2s;
+}
+
+select:open::picker-icon {
+  rotate: 180deg;
+}
+
+option::checkmark {
+  display: none;
+}
+
+selectedcontent,
+option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+::picker(select) {
+  margin-top: 4px;
+  padding: 4px;
+  background: var(--color-paper);
+  border: 1.5px solid var(--color-ink);
+  border-radius: var(--radius);
+}
+
+option {
+  padding: 9px 14px;
+  color: var(--color-ink);
+  border-radius: 2px;
+  font-family: var(--font-hanken);
+  font-size: var(--text-sm);
+}
+
+option:checked {
+  background: var(--color-foam);
+  font-weight: 800;
+}
+
+.mural-filter {
+  min-width: 160px;
+  padding: 9px 14px;
+  background: #fffdf8;
+  color: var(--color-ink);
+  border: 2px solid var(--color-white);
+  border-radius: var(--radius);
+  font-family: var(--font-hanken);
+  font-size: var(--text-base);
+  font-weight: 600;
+  text-align: left;
+}
+
+.mural-filter option:checked {
+  background: var(--color-foam);
+  font-weight: 800;
+}
+
+.mural-filter hr {
+  margin: 4px 0;
+  border-top-width: 1px;
+}
+
+/* ---------- Quadro do mural: papéis fixados sobre o mar profundo ---------- */
+
+.grid-area {
+  --focus-ring: var(--color-ipe);
+  width: 100%;
+  height: min(72dvh, 720px);
+  min-height: 420px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: var(--color-slate);
+  border: 2px solid var(--color-slate);
+  border-radius: var(--radius);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-green) #0a1c28;
+}
+
+.mural-grid {
+  width: 100%;
+  min-height: 100%;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  align-content: start;
+  gap: 20px;
+  background: var(--color-slate);
+}
+
+@media (max-width: 560px) {
+  .mural-grid {
+    padding: 14px;
+    gap: 14px;
+  }
+}
