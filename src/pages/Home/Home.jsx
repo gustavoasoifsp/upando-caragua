@@ -66,7 +66,7 @@ export default function Home() {
                     <div className="banner-text">
                         <h1>CarÁgua</h1>
                         <p>Acesse nossa página de informações, com dados, explicações e mais sobre o meio ambiente e o saneamento básico:</p>
-                        <NavLink to="/educacao/agua">Educação</NavLink>
+                        <NavLink to="/info/agua">Educação</NavLink>
                     </div>
                 </figure>
 
