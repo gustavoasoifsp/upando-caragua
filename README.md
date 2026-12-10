@@ -96,17 +96,9 @@ O **CarÁgua** foi criado para **informar a população** e **incentivar mudanç
   - Criar, editar e excluir gráficos (com validação de JSON)
 - **Moderador** pode:
   - Moderar posts (aprovar, rejeitar, excluir)
-  - Editar notícias
 - **Moderação** de posts em `/moderacao`
 
 ---
-
-## Acessibilidade 
-
-### Alto Contraste
-- Um tema alternativo do site que visa facilitar a visibilidade para com pessoas com baixa visão, dislexia, daltonismo, entre outras peculiaridades
-
-## Variaveis de ambiente
 
 ### .Env
 - VITE_SUPABASE_URL=https://qzfegnhljcikgjftfrtv.supabase.co
